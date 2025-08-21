@@ -4,7 +4,7 @@ Welcome to the o2l wiki!
 ## 📚 Documentation Structure
 
 ### Language Reference
-- [**Language Overview**](Language-Overview.md) - Complete introduction to O²L
+- [**Language Overview**](Language-Overview) - Complete introduction to O²L
 - [**Syntax Guide**](Syntax-Guide.md) - Detailed syntax documentation
 - [**Type System**](Type-System.md) - O²L's type system and data types
 - [**Object System**](Object-System.md) - Objects, properties, and methods
