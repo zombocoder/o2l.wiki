@@ -1,5 +1,4 @@
-# O²L Programming Language Wiki
-Welcome to the comprehensive technical documentation for the O²L Programming Language.
+# Welcome to the comprehensive technical documentation for the O²L Programming Language.
 
 ## 📚 Documentation Structure
 
